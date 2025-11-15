@@ -1,0 +1,50 @@
+/* تنظیمات کلی صفحه */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* کانتینر برای قرار دادن دو select */
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 300px;
+}
+
+/* استایل عمومی برای select ها */
+select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid #9face6;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* وقتی موس روی select میره */
+select:hover {
+  border-color: #74ebd5;
+  box-shadow: 0 0 8px rgba(116, 235, 213, 0.6);
+}
+
+/* وقتی فوکوس می‌گیره */
+select:focus {
+  border-color: #5a7be6;
+  box-shadow: 0 0 10px rgba(90, 123, 230, 0.6);
+}
+
+/* استایل گزینه‌ها */
+option {
+  padding: 10px;
+}
